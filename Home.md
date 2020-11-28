@@ -1,3 +1,5 @@
 # Welcome to the HA wiki!
 # Host Hardware
-[Home Assistant](https://www.home-assistant.io/) is virtualized on [Proxmox](https://www.proxmox.com/en/)
+Install script:
+DrZzs Video https://youtu.be/JAHKftNVTco
+Github Script: https://github.com/whiskerz007/proxmox_hassos_install
